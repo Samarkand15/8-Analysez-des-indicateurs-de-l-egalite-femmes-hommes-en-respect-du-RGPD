@@ -1,0 +1,257 @@
+"sexe","etat_civil","conge_maternite_A-1","enfants","anciennete_an","distance_domicile","service","work_accident","niveau_de_satisfaction","contrat","duree_hebdo","salaire_base_mensuel","%variable_moyen","augmentation","promotion","salarie_pseudo","salaire_etp"
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Marketing","Non",34,"CDI",35,9999.3833,27,0,0,"E_9f9b3e6f0799",9999.3833
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",78,"CDI",35,9978.15,34,0,0,"E_206526caba41",9978.15
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Marketing","Non",45,"CDI",35,9940.2333,24,0,0,"E_13f7309a62b0",9940.2333
+"H","0",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","RH","Non",58,"CDI",35,9928.1,27,1,1,"E_ec7419e440f8",9928.1
+"F","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Consultant","Non",60,"CDI",35,9873.5,13,0,0,"E_e6e766d0ccde",9873.5
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",40,"CDI",35,9785.5333,28,0,0,"E_be62bf226db8",9785.5333
+"F","Célibataire",0,"0 enfant","6 à 10 ans","Plus de 50 km","Consultant","Non",69,"CDI",35,9782.5,38,0,0,"E_eb0177c337bc",9782.5
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Oui",13,"CDI",35,9777.95,4,1,0,"E_93178000a61c",9777.95
+"H","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",72,"CDI",35,9737,12,1,1,"E_850082e92daf",9737
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","RH","Non",3,"CDI",35,9642.9667,17,0,0,"E_20378f9c6249",9642.9667
+"H","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","RH","Oui",32,"CDI",35,9635.3833,19,1,0,"E_71038f8952cb",9635.3833
+"H","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Informatique","Non",77,"CDI",35,9573.2,5,1,0,"E_d9f714c3901c",9573.2
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",48,"CDI",35,9573.2,7,0,0,"E_8fa0eb46231e",9573.2
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",15,"CDI",35,9555,20,1,0,"E_a3aea59bf192",9555
+"F","0",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",81,"CDI",35,9497.3667,17,1,0,"E_86bd3f119ab3",9497.3667
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Non",52,"CDI",35,9488.2667,38,1,1,"E_c229ba27f7c5",9488.2667
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",1,"CDI",35,9447.3167,0,1,0,"E_c89e3c0aabd9",9447.3167
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",9,"CDI",35,9426.0833,24,1,0,"E_50c138e7bb4e",9426.0833
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",25,"CDI",35,9400.3,3,1,0,"E_69f366f445c5",9400.3
+"F","0",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Informatique","Non",74,"CDI",35,9366.9333,8,1,1,"E_d3a98e7e08a2",9366.9333
+"F","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Compta Finances","Non",84,"CDI",35,9256.2167,1,1,0,"E_c09370cdd03c",9256.2167
+"F","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Marketing","Non",69,"CDI",35,9218.3,4,0,0,"E_7069eb02b3f6",9218.3
+"F","Célibataire",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Consultant","Non",7,"CDI",35,9162.1833,17,1,0,"E_c44a343de624",9162.1833
+"H","Célibataire",0,"3 enfants ou plus",,,"Informatique","Oui",8,"CDI",35,9096.9667,21,0,0,"E_cd9071a99c93",9096.9667
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",11,"CDI",35,9069.6667,1,0,0,"E_430448e4acb0",9069.6667
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","RH","Non",1,"CDI",35,9039.3333,20,1,1,"E_6050d601a5f1",9039.3333
+"F","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","RH","Non",59,"CDI",32,8860.8,19,1,0,"E_9cc458f5e5c4",9691.5
+"F","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Oui",84,"CDI",35,8828.5167,17,0,1,"E_18bd3f4f1429",8828.5167
+"F","Célibataire",0,"3 enfants ou plus",,,"RH","Non",62,"CDI",35,8746.6167,19,0,1,"E_f3adc3474a21",8746.6167
+"H","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Informatique","Non",93,"CDI",35,8716.2833,20,0,0,"E_8a35dd7bc172",8716.2833
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Non",80,"CDI",35,8714.7667,37,1,0,"E_d51f97901d2d",8714.7667
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Marketing","Non",89,"CDI",35,8696.5667,34,1,0,"E_6a43a1ddf667",8696.5667
+"H","0",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Compta Finances","Non",26,"CDI",35,8696.5667,37,0,0,"E_9761fab1923b",8696.5667
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",25,"CDI",35,8655.6167,26,1,0,"E_dddf4c743a4e",8655.6167
+"F","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Non",44,"CDI",35,8629.8333,3,0,0,"E_e1b977b72409",8629.8333
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",87,"CDI",35,8563.1,7,0,0,"E_971c388c8eab",8563.1
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Informatique","Non",35,"CDI",35,8458.45,1,0,0,"E_257f4eafabe7",8458.45
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",44,"CDI",35,8428.1167,18,1,0,"E_a70a1cbc60e7",8428.1167
+"F","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",96,"CDI",35,8422.05,38,0,1,"E_b1639934b197",8422.05
+"H","0",0,"0 enfant","6 à 10 ans","Plus de 50 km","Commercial","Oui",14,"CDI",35,8337.1167,16,0,1,"E_fcc16dfdda93",8337.1167
+"F","0",0,"3 enfants ou plus",,,"Compta Finances","Non",42,"CDI",35,8332.5667,12,0,0,"E_7c69b9adc74f",8332.5667
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",60,"CDI",35,8328.0167,14,1,0,"E_27155d23243c",8328.0167
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","RH","Non",78,"CDI",35,8277.9667,10,0,0,"E_347fd5b1989f",8277.9667
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",32,"CDI",35,8218.8167,14,0,0,"E_f59a537e5bb9",8218.8167
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",54,"CDI",35,8126.3,36,1,0,"E_80af412b9aff",8126.3
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",69,"CDI",35,8108.1,38,0,0,"E_4f2f657238e8",8108.1
+"H","0",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",70,"CDI",35,8073.2167,38,1,1,"E_eb7ee85a8357",8073.2167
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",75,"CDI",35,8056.5333,14,0,0,"E_1670befc5d87",8056.5333
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",32,"CDI",35,8056.5333,13,0,1,"E_2f4878bdc6cd",8056.5333
+"F","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",78,"CDI",35,7942.7833,38,1,0,"E_cacb289715a2",7942.7833
+"H","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Commercial","Oui",42,"CDI",35,7927.6167,32,1,0,"E_ed7c29727983",7927.6167
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Oui",65,"CDI",35,7898.8,35,0,0,"E_4d0883034179",7898.8
+"F","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",53,"CDI",35,7889.7,27,0,0,"E_891c986aad98",7889.7
+"F","0",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","RH","Non",63,"CDI",35,7877.5667,36,1,0,"E_85afdccee50d",7877.5667
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",96,"CDI",35,7753.2,21,1,0,"E_e61cb9bcce05",7753.2
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Oui",31,"CDI",35,7713.7667,23,1,0,"E_a550384dd72e",7713.7667
+"H","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","RH","Non",86,"CDI",35,7710.7333,27,0,0,"E_56fc086d637a",7710.7333
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","RH","Non",47,"CDI",35,7687.9833,9,0,0,"E_a49747e85eaa",7687.9833
+"F","Marié",0,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Consultant","Non",77,"CDI",35,7672.8167,37,1,1,"E_ec691890a013",7672.8167
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Informatique","Non",54,"CDI",35,7654.6167,5,1,0,"E_1192841a679d",7654.6167
+"F","0",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","RH","Non",84,"CDI",35,7637.9333,21,1,0,"E_53a07811b63d",7637.9333
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Marketing","Non",59,"CDI",35,7637.9333,27,0,0,"E_c54d0e7c1a2b",7637.9333
+"F","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",55,"CDI",35,7601.5333,19,1,1,"E_4721393b5aaa",7601.5333
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Non",77,"CDI",35,7496.8833,6,1,0,"E_f1c135a0c609",7496.8833
+"F","0",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Compta Finances","Non",70,"CDI",35,7377.0667,17,1,0,"E_417ab2833e46",7377.0667
+"H","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Marketing","Non",17,"CDI",28,7358.8667,31,1,0,"E_8609f49001d0",9198.583375
+"F","0",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Consultant","Non",24,"CDI",35,7308.8167,12,0,0,"E_d3ea475f9911",7308.8167
+"F","Marié",0,"0 enfant","6 à 10 ans","Plus de 50 km","Consultant","Non",34,"CDI",35,7304.2667,17,1,0,"E_82e306e3e828",7304.2667
+"H","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",5,"CDI",28,7269.08,7,1,1,"E_ca9b15f4aea0",9086.35
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",64,"CDI",35,7264.8333,31,0,0,"E_ab9f241cb2f3",7264.8333
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","RH","Non",84,"CDI",35,7263.3167,30,1,1,"E_ff3f0d782f16",7263.3167
+"H","0",0,"1-2 enfants",,,"Compta Finances","Non",66,"CDI",35,7185.9667,7,1,0,"E_810e8d93cadd",7185.9667
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Marketing","Non",54,"CDI",35,7184.45,37,1,1,"E_7bffb87d93e2",7184.45
+"H","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",89,"CDI",35,7178.3833,38,1,0,"E_2dc630f4b0bd",7178.3833
+"F","Célibataire",0,"0 enfant","1 à 5 ans","Moins de 5 km","RH","Non",6,"CDI",35,7157.15,3,0,0,"E_e84595bf528f",7157.15
+"F","0",1,"1-2 enfants","6 à 10 ans","Plus de 50 km","RH","Oui",42,"CDI",35,7148.05,21,1,0,"E_b9eaeba3082f",7148.05
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",39,"CDI",35,7098,1,1,0,"E_5530e77fe707",7098
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Informatique","Non",31,"CDI",35,7081.3167,26,0,0,"E_922857edfbf8",7081.3167
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",99,"CDI",35,6973.6333,31,0,1,"E_6da8b500ca35",6973.6333
+"F","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",21,"CDI",35,6902.35,17,0,1,"E_e759f1365a9b",6902.35
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",1,"CDI",24,6842.16,21,1,0,"E_6b6e4e51c1b0",9978.15
+"F","Célibataire",1,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Commercial","Oui",41,"CDI",35,6838.65,5,1,0,"E_708e1be85362",6838.65
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",47,"CDI",35,6818.9333,14,1,0,"E_8926ba2bf806",6818.9333
+"F","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",6,"CDI",32,6743.36,4,0,0,"E_9e9dd69efb32",7375.549999999999
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Oui",63,"CDI",35,6591.4333,19,0,0,"E_fefcdc7a3897",6591.4333
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",67,"CDI",35,6583.85,13,1,0,"E_73273d8d99c3",6583.85
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Informatique","Non",4,"CDI",35,6526.2167,36,0,1,"E_84e32878eaa3",6526.2167
+"H","0",0,"0 enfant","6 à 10 ans","Plus de 50 km","Informatique","Oui",30,"CDI",35,6494.3667,1,0,0,"E_3584b8e6f30c",6494.3667
+"F","0",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Consultant","Non",72,"CDI",35,6413.9833,24,1,0,"E_3583e3b647ed",6413.9833
+"H","0",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",80,"CDI",35,6409.4333,21,0,0,"E_bba984038fb1",6409.4333
+"H","0",0,"0 enfant","6 à 10 ans","Plus de 50 km","Consultant","Non",68,"CDI",35,6398.8167,11,1,0,"E_913f5924be5c",6398.8167
+"F","Marié",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Informatique","Non",4,"CDI",35,6356.35,26,1,0,"E_edcdc108cfd9",6356.35
+"F","0",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",39,"CDI",35,6301.75,34,0,0,"E_15db5d54430e",6301.75
+"F","Marié",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Commercial","Non",3,"CDI",35,6212.2667,5,1,0,"E_491b4ab4d332",6212.2667
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",56,"CDI",35,6195.5833,23,0,1,"E_cccb6fb17f50",6195.5833
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Informatique","Non",57,"CDI",24,6178.64,17,0,0,"E_c217cd86b15f",9010.516666666666
+"H","Célibataire",0,"0 enfant","6 à 10 ans","Plus de 50 km","RH","Non",29,"CDI",35,6175.8667,38,0,0,"E_3a017e86aeb1",6175.8667
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",38,"CDI",35,6163.7333,16,1,1,"E_25538d066978",6163.7333
+"F","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",94,"CDI",35,6127.3333,0,1,1,"E_b7622e53ced9",6127.3333
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Oui",7,"CDI",35,6121.2667,32,0,0,"E_a6885912415d",6121.2667
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",36,"CDI",35,6043.9167,3,1,0,"E_5a46b2cb3629",6043.9167
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",74,"CDI",35,6031.7833,39,1,0,"E_61d242c8a410",6031.7833
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Oui",70,"CDI",35,6002.9667,2,1,0,"E_10839b9db746",6002.9667
+"H","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",17,"CDI",35,5984.7667,6,0,0,"E_4afa323d45f2",5984.7667
+"F","0",0,"0 enfant","6 à 10 ans","Plus de 50 km","Marketing","Non",1,"CDI",24,5951.92,32,1,0,"E_794348341f1c",8679.883333333333
+"H","0",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",41,"CDI",35,5949.8833,17,1,0,"E_e5b941b23361",5949.8833
+"H","Marié",0,"3 enfants ou plus",,,"Marketing","Non",37,"CDI",35,5930.1667,33,0,0,"E_4c54d49437ef",5930.1667
+"F","0",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",15,"CDI",24,5895.76,23,1,0,"E_fcff926f4f9e",8597.983333333334
+"H","0",0,"1-2 enfants",,,"Consultant","Non",94,"CDI",35,5810.35,36,1,0,"E_2e80101a4a36",5810.35
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",15,"CDI",35,5805.8,37,0,0,"E_154241faca33",5805.8
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Non",19,"CDI",35,5749.6833,17,0,0,"E_d13667b41339",5749.6833
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",51,"CDI",35,5739.0667,6,1,1,"E_242e577222e0",5739.0667
+"H","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",100,"CDI",24,5724.16,15,1,0,"E_87d2fe3be481",8347.733333333334
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",50,"CDI",35,5585.8833,17,1,0,"E_1ca5b089f728",5585.8833
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",86,"CDI",35,5581.3333,20,1,1,"E_efc4f297b439",5581.3333
+"F","0",0,"1-2 enfants",,,"RH","Non",7,"CDI",35,5522.1833,9,1,0,"E_788ccf9aa296",5522.1833
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",81,"CDI",35,5517.6333,23,1,1,"E_ad8674c8da78",5517.6333
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Non",47,"CDI",35,5464.55,34,0,0,"E_baaab35c678a",5464.55
+"H","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Marketing","Non",25,"CDI",24,5462.08,39,0,0,"E_96b71e2a4e8b",7965.533333333333
+"H","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Consultant","Non",8,"CDI",35,5455.45,7,0,0,"E_efb81712a01b",5455.45
+"H","0",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Consultant","Non",51,"CDI",24,5448.56,30,0,0,"E_f6f9d6209a5e",7945.816666666667
+"F","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",51,"CDI",35,5388.7167,30,1,0,"E_527861b4ea18",5388.7167
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",80,"CDI",35,5359.9,4,1,0,"E_c9626e2a5fd2",5359.9
+"F","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","RH","Non",30,"CDI",35,5293.1667,39,0,0,"E_d4c41cce6375",5293.1667
+"H","0",0,"0 enfant","1 à 5 ans","Moins de 5 km","Informatique","Non",32,"CDI",35,5212.7833,11,0,0,"E_94ed4a747e9b",5212.7833
+"F","Célibataire",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","RH","Non",77,"CDI",35,5106.6167,10,0,0,"E_610ed239e75a",5106.6167
+"H","Marié",0,"0 enfant","6 à 10 ans","Plus de 50 km","Consultant","Non",62,"CDI",28,5097.2133,10,1,0,"E_ec68268d75d1",6371.516625
+"F","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Non",31,"CDI",35,5092.9667,11,1,0,"E_5fe7e6e4a65c",5092.9667
+"F","Marié",0,"0 enfant","1 à 5 ans","Moins de 5 km","RH","Non",20,"CDI",35,5076.2833,33,0,0,"E_c81fc657da57",5076.2833
+"F","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","RH","Non",55,"CDI",35,5067.1833,39,1,0,"E_1e3301cea89f",5067.1833
+"F","0",1,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",46,"CDI",35,5056.5667,24,1,0,"E_c85b4a47e141",5056.5667
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","RH","Non",95,"CDI",35,5035.3333,24,0,0,"E_cf581ca226c5",5035.3333
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",52,"CDI",35,4988.3167,8,0,0,"E_536fbde6c9db",4988.3167
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",66,"CDI",24,4974.32,32,0,0,"E_90fb2c804a54",7254.216666666666
+"F","Marié",0,"0 enfant","6 à 10 ans","Plus de 50 km","Commercial","Non",1,"CDI",24,4882.8,17,1,0,"E_b04575aa39a7",7120.75
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","RH","Non",11,"CDI",24,4851.6,14,0,0,"E_38d4a5266c9e",7075.25
+"H","0",0,"0 enfant",,,"Consultant","Non",33,"CDI",24,4795.44,19,0,1,"E_6066c000e977",6993.349999999999
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",73,"CDI",35,4763.85,7,1,0,"E_253ee917ec69",4763.85
+"F","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",46,"CDI",35,4712.2833,26,1,0,"E_1afa633a12f7",4712.2833
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Informatique","Oui",32,"CDI",35,4663.75,5,0,0,"E_5a91980fbc5e",4663.75
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",92,"CDI",35,4624.3167,15,0,0,"E_952d853c8672",4624.3167
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Oui",51,"CDI",35,4563.65,38,1,0,"E_d894215fad5f",4563.65
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",90,"CDI",35,4516.6333,34,1,0,"E_192d5b0f1ec8",4516.6333
+"H","Marié",0,"1-2 enfants",,,"RH","Non",46,"CDI",35,4499.95,22,1,0,"E_734cf3ba49fb",4499.95
+"H","Marié",0,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Consultant","Non",2,"CDI",35,4449.9,33,1,0,"E_59a1cbb283e0",4449.9
+"F","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Marketing","Non",29,"CDI",35,4424.1167,30,0,0,"E_a6aa0a399c80",4424.1167
+"H","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",28,"CDI",35,4421.0833,6,1,1,"E_969205705993",4421.0833
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",39,"CDI",35,4296.7167,39,0,0,"E_f29762b92676",4296.7167
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",82,"CDI",35,4289.1333,12,0,1,"E_bc26aea75888",4289.1333
+"H","Marié",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Consultant","Non",50,"CDI",35,4281.55,13,1,0,"E_8628f725ed42",4281.55
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",48,"CDI",35,4263.35,31,0,0,"E_e6aa61e3b074",4263.35
+"F","Célibataire",0,"0 enfant","6 à 10 ans","Plus de 50 km","Compta Finances","Non",4,"CDI",35,4204.2,39,1,0,"E_56235a3eff15",4204.2
+"F","0",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Compta Finances","Non",14,"CDI",35,4198.1333,34,1,0,"E_322abf127d72",4198.1333
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Informatique","Non",41,"CDI",24,4165.2,12,0,0,"E_46ab7e45df23",6074.249999999999
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Commercial","Oui",60,"CDI",35,4152.6333,7,1,0,"E_16d1fb2ba783",4152.6333
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",34,"CDI",35,4134.4333,22,0,0,"E_2b6b7a3d6a71",4134.4333
+"F","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","RH","Non",35,"CDI",24,4117.36,8,1,0,"E_c2da79993997",6004.483333333333
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",74,"CDI",35,4082.8667,28,0,0,"E_aed3d5b9d07f",4082.8667
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",37,"CDI",35,4022.2,14,0,0,"E_cbe485815c40",4022.2
+"F","0",0,"0 enfant","6 à 10 ans","Plus de 50 km","Compta Finances","Non",93,"CDI",35,4013.1,12,0,0,"E_1e1c51560619",4013.1
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",60,"CDI",35,4000.9667,40,1,0,"E_47ae92f1943f",4000.9667
+"H","0",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",13,"CDI",35,3891.7667,32,0,0,"E_417e2c9ef487",3891.7667
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",49,"CDI",35,3882.6667,1,0,1,"E_b57037cac3c1",3882.6667
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",47,"CDI",24,3853.2,9,1,1,"E_5a2541278a3f",5619.249999999999
+"F","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","RH","Non",99,"CDI",35,3835.65,26,0,0,"E_e84eb14a64fd",3835.65
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",39,"CDI",35,3803.8,30,0,0,"E_635cbe870316",3803.8
+"F","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",61,"CDI",35,3800.7667,9,1,1,"E_74046d7dd18d",3800.7667
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",29,"CDI",35,3797.7333,24,0,0,"E_777d1ffbfc23",3797.7333
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Oui",62,"CDI",35,3705.2167,29,1,0,"E_57cce37b2909",3705.2167
+"H","Marié",0,"1-2 enfants","Moins d’1 an","Plus de 50 km","Marketing","Non",25,"CDD",35,3693.0833,24,0,0,"E_54c7a01ce81b",3693.0833
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",95,"CDI",35,3677.9167,33,0,1,"E_bfa59d3dc4b2",3677.9167
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",69,"CDI",35,3655.1667,33,0,0,"E_769305dbb000",3655.1667
+"F","0",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Marketing","Non",96,"CDD",35,3640,6,0,0,"E_f133068a1ebc",3640
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",38,"CDI",35,3597.5333,32,1,0,"E_866eb1ab1f6d",3597.5333
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",81,"CDI",35,3582.3667,30,1,0,"E_b3dfdcdf579a",3582.3667
+"F","Célibataire",1,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",1,"CDI",35,3547.4833,39,1,0,"E_d146585309a0",3547.4833
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",92,"CDI",35,3508.05,11,0,1,"E_f9507ad380e6",3508.05
+"H","Célibataire",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","RH","Non",65,"CDI",35,3486.8167,19,0,0,"E_e545cc52996b",3486.8167
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Marketing","Oui",99,"CDI",35,3462.55,3,1,0,"E_a88aeda031af",3462.55
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",25,"CDI",35,3459.5167,30,0,0,"E_26cd506fee20",3459.5167
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",44,"CDI",35,3436.7667,27,1,0,"E_ffbb1e8097df",3436.7667
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",56,"CDI",35,3383.6833,23,0,0,"E_9d09de424af7",3383.6833
+"H","Marié",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","RH","Non",90,"CDI",35,3335.15,28,1,0,"E_24fd3d4322cc",3335.15
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",42,"CDI",35,3260.8333,30,1,0,"E_a87b627970f2",3260.8333
+"F","Marié",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Marketing","Non",25,"CDI",35,3256.2833,34,0,0,"E_f941396d6ef7",3256.2833
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",36,"CDI",35,3232.0167,35,0,0,"E_741de310b4ec",3232.0167
+"F","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","RH","Non",23,"CDI",35,3218.3667,27,1,0,"E_ae91591f6593",3218.3667
+"F","Célibataire",0,"1-2 enfants","Moins d’1 an","Plus de 50 km","Compta Finances","Non",45,"CDD",35,3201.6833,38,0,0,"E_6f40ee1883c2",3201.6833
+"F","Marié",0,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Commercial","Non",58,"CDD",35,3185,3,0,0,"E_73aa0261d459",3185
+"F","Marié",0,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Consultant","Non",18,"CDD",35,3168.3167,10,0,0,"E_609499d179dc",3168.3167
+"F","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Commercial","Oui",67,"CDI",35,3165.2833,0,0,0,"E_d441672aea9e",3165.2833
+"F","0",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","RH","Non",48,"CDI",24,3116.88,37,0,0,"E_4dabb7c328bc",4545.45
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",19,"CDI",35,3097.0333,13,0,0,"E_ac8e30b70703",3097.0333
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",73,"CDI",24,3060.72,6,0,0,"E_bd8238a1ce88",4463.549999999999
+"F","Marié",0,"1-2 enfants","Moins d’1 an","Plus de 50 km","Consultant","Non",24,"CDD",35,3033.3333,8,0,0,"E_186a1c9b69b2",3033.3333
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",15,"CDI",35,3012.1,19,1,0,"E_16a1a907f5c0",3012.1
+"H","Célibataire",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Marketing","Non",22,"CDI",35,2998.45,21,1,0,"E_525f50354f79",2998.45
+"F","Marié",0,"1-2 enfants",,,"Commercial","Oui",97,"CDI",35,2928.6833,33,1,1,"E_31e80642ba9d",2928.6833
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",89,"CDI",35,2918.0667,39,1,0,"E_f615331ab5b9",2918.0667
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",98,"CDI",35,2916.55,35,1,0,"E_b935eadce975",2916.55
+"F","Célibataire",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Marketing","Non",40,"CDI",35,2912,35,0,1,"E_1df9ce10025c",2912
+"F","Célibataire",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Commercial","Non",76,"CDD",35,2881.6667,27,0,0,"E_876fefe25076",2881.6667
+"H","0",0,"0 enfant","1 à 5 ans","Moins de 5 km","Informatique","Oui",81,"CDD",35,2848.3,15,1,0,"E_d1ae90169754",2848.3
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",69,"CDI",35,2843.75,2,0,0,"E_dc52a68aebed",2843.75
+"H","Célibataire",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Consultant","Non",24,"CDI",35,2834.65,15,1,0,"E_40d03db32551",2834.65
+"H","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Commercial","Non",86,"CDI",35,2828.5833,21,0,0,"E_2441021e6204",2828.5833
+"H","Célibataire",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Consultant","Non",9,"CDI",28,2813.72,8,1,0,"E_57c7443292f1",3517.1499999999996
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",66,"CDI",35,2777.0167,10,1,0,"E_b7c7c37d020a",2777.0167
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Oui",89,"CDI",35,2769.4333,33,0,0,"E_ae3c76c501ef",2769.4333
+"H","0",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","RH","Non",88,"CDI",35,2767.9167,6,1,0,"E_3229d5c4b976",2767.9167
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","RH","Non",47,"CDI",24,2735.2,27,0,0,"E_4b985feae290",3988.833333333333
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",3,"CDI",35,2731.5167,4,1,0,"E_52b5deda3e35",2731.5167
+"H","0",0,"0 enfant","1 à 5 ans","Moins de 5 km","Consultant","Non",60,"CDI",35,2675.4,20,1,0,"E_25b4487c481c",2675.4
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",70,"CDI",35,2604.1167,32,1,0,"E_aff9cec5a7f6",2604.1167
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",68,"CDI",35,2561.65,13,0,0,"E_4a22acbd5a17",2561.65
+"H","Marié",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Consultant","Oui",59,"CDD",35,2558.6167,22,0,0,"E_158ab6c96c14",2558.6167
+"H","Marié",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Commercial","Oui",79,"CDI",35,2511.6,21,0,0,"E_c35771f0bf04",2511.6
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","RH","Non",98,"CDI",24,2507.44,18,1,1,"E_d3f7915fe2b5",3656.6833333333334
+"F","Célibataire",0,"0 enfant","1 à 5 ans","Moins de 5 km","Consultant","Oui",6,"CDD",32,2496,21,0,0,"E_46a6234add25",2730
+"F","Marié",0,"1-2 enfants","Moins d’1 an","Plus de 50 km","Marketing","Oui",70,"CDD",35,2426.6667,21,0,0,"E_213498876275",2426.6667
+"H","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Oui",62,"CDI",35,2396.3333,11,0,0,"E_1580f5643123",2396.3333
+"F","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",52,"CDI",35,2369.0333,20,0,0,"E_b449355a39ba",2369.0333
+"H","Célibataire",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Consultant","Non",100,"CDD",32,2357.3333,12,0,0,"E_f0b41cbb3f63",2578.3332968749996
+"F","Célibataire",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Commercial","Non",63,"CDI",35,2309.8833,23,0,0,"E_8ff1f760e379",2309.8833
+"F","0",0,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Consultant","Non",81,"CDD",35,2226.4667,2,0,0,"E_b07ab9746fd4",2226.4667
+"F","Célibataire",0,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Consultant","Non",60,"CDI",35,2132.4333,18,1,1,"E_f33ff8c0c593",2132.4333
+"F","0",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Compta Finances","Non",84,"CDD",35,2123.3333,39,0,0,"E_dde14e0e07a4",2123.3333
+"F","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Compta Finances","Oui",40,"CDI",35,2079.35,7,1,1,"E_35eb9f9f628c",2079.35
+"F","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",59,"CDI",35,2073.2833,28,0,0,"E_c33125d5172c",2073.2833
+"F","0",0,"1-2 enfants","1 à 5 ans","Moins de 5 km","Commercial","Non",58,"CDI",35,2070.25,34,0,0,"E_70eb2f963dcc",2070.25
+"F","0",1,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",95,"CDI",35,2070.25,24,1,0,"E_b08635651a13",2070.25
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",37,"CDI",24,2055.04,12,0,0,"E_e31ead6538c1",2996.933333333333
+"F","Célibataire",0,"0 enfant",,,"Compta Finances","Non",12,"CDI",35,2052.05,13,0,0,"E_a45f81b2c896",2052.05
+"F","Célibataire",0,"1-2 enfants","6 à 10 ans","Plus de 50 km","Consultant","Non",92,"CDI",35,2027.7833,19,0,0,"E_29eff1a05202",2027.7833
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",42,"CDI",35,2024.75,4,1,0,"E_c95f79749eb0",2024.75
+"F","0",1,"1-2 enfants","1 à 5 ans","Moins de 5 km","Compta Finances","Non",44,"CDI",35,2008.0667,35,1,0,"E_8440be45e1af",2008.0667
+"H","0",0,"0 enfant","1 à 5 ans","Moins de 5 km","Marketing","Non",19,"CDD",35,1989.8667,5,0,0,"E_a09114ecf70c",1989.8667
+"H","Célibataire",0,"1-2 enfants",,,"Compta Finances","Non",31,"CDI",35,1979.25,6,1,0,"E_27f7c8a7b5b9",1979.25
+"F","Marié",1,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Compta Finances","Non",18,"CDD",35,1920.1,17,1,0,"E_859c23babd05",1920.1
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Consultant","Non",45,"CDI",35,1873.0833,27,0,0,"E_d50f35077c82",1873.0833
+"F","Célibataire",1,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Marketing","Non",67,"CDI",35,1863.9833,12,1,0,"E_709bc14a0c46",1863.9833
+"H","Célibataire",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",15,"CDI",28,1851.5467,19,0,0,"E_686ca946ef9a",2314.433375
+"H","0",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",15,"CDI",35,1835.1667,6,0,0,"E_3b5f8f2b003d",1835.1667
+"H","Marié",0,"3 enfants ou plus","6 à 10 ans","Plus de 50 km","Compta Finances","Non",17,"CDI",35,1833.65,8,0,1,"E_81e68bca5d4c",1833.65
+"H","Célibataire",0,"3 enfants ou plus","1 à 5 ans","Moins de 5 km","Consultant","Non",81,"CDI",35,1803.3167,8,1,0,"E_c3063a3595b3",1803.3167
+"F","0",0,"1-2 enfants",,,"Consultant","Non",47,"CDI",35,1774.5,16,1,0,"E_a6a965923f6d",1774.5
+"H","0",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",44,"CDI",35,1772.9833,20,1,1,"E_e255540f8dfa",1772.9833
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",87,"CDI",24,1709.76,10,1,1,"E_f8a27f9a6214",2493.3999999999996
+"F","0",0,"3 enfants ou plus",,,"Consultant","Non",87,"CDI",35,1703.2167,39,1,0,"E_fe14a53797d4",1703.2167
+"H","Marié",0,"3 enfants ou plus","Plus de 10 ans","Plus de 50 km","Consultant","Non",98,"CDI",35,1697.15,17,1,0,"E_e91b7d902458",1697.15
+"H","Marié",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Marketing","Non",32,"CDI",35,1669.85,22,1,0,"E_f271abb3e2b4",1669.85
+"H","0",0,"0 enfant","Plus de 10 ans","Plus de 50 km","Consultant","Non",69,"CDI",35,1651.65,18,0,0,"E_791cdc07193f",1651.65
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Marketing","Non",40,"CDI",35,1598.5667,18,0,1,"E_241ecbeda1ae",1598.5667
+"H","Célibataire",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Commercial","Non",62,"CDI",35,1590.9833,30,1,1,"E_67b3fc1bb8ab",1590.9833
+"H","0",0,"0 enfant","6 à 10 ans","Plus de 50 km","Consultant","Non",30,"CDI",24,1110.72,14,1,0,"E_c714ae26a4cb",1619.8
+"F","Marié",0,"1-2 enfants","Plus de 10 ans","Plus de 50 km","Compta Finances","Non",68,"CDI",24,1059.76,1,0,1,"E_5d78fe637720",1545.4833333333333
